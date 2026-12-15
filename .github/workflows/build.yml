@@ -33,7 +33,7 @@ jobs:
             echo "===== $app ====="
             cd "apps/$app"
             npm install --no-audit --no-fund
-            npm uninstall @capacitor-firebase/authentication || true
+            npm uninstall @capacitor-firebase/authentication cordova-plugin-purchase || true
             npx cap add android
             npx cap sync android
             cd android
