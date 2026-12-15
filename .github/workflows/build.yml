@@ -35,6 +35,7 @@ jobs:
             npm install --no-audit --no-fund
             npm uninstall @capacitor-firebase/authentication cordova-plugin-purchase || true
             npx cap add android
+            npx --yes @capacitor/assets@3 generate --android || echo "아이콘 생성 건너뜀"
             npx cap sync android
             cd android
             chmod +x gradlew
